@@ -32,7 +32,7 @@ optional arguments:
                         image(s)
 ```
 * -c/--config: The config file is used only to control logging behaviour.
-* -r/--region: The region to search for launch configurations
+* -r/--region: The region to search for launch configurations. Default region is set on [galintools.json](https://github.com/galindro/galintools/wiki/Config-File:-galintools.json)
 * -l/--launchconfig: List of launch configurations to use. If isn't used, ALL launch configurations will be marked for deletion
 * -d/--deleteami: You could choose to delete the ec2 image associated with the launch configuration. Just use this parameter for that.
 * -s/--deletesnapshots: You could choose to delete the snapshots of the ec2 image associated with the launch configuration. Just use this parameter for that. This argument needs argument -d/--deleteami.
