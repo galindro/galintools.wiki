@@ -6,7 +6,9 @@ This configuration file is used to set default values of constants and logging b
 
 ## Logging
 
-To configure logging behaviour, you need to change parameters inside "log" key. Those parameters obey the [Configuration dictionary schema](https://docs.python.org/2/library/logging.config.html#logging-config-dictschema) of Python's logging.config module.
+To configure logging behaviour, you need to change parameters inside "log" section. Those parameters obey the [Configuration dictionary schema](https://docs.python.org/2/library/logging.config.html#logging-config-dictschema) of Python's logging.config module.
+
+Each script could overwrite this config declaring the same "log" section on it's configuration file.
 
 ## Constants
 
