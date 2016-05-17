@@ -16,15 +16,18 @@ Download your keys into a directory in your station and save the path in your mi
 Create an alias into .bashrc or .profile:
 
 ```bash
+. /opt/galintools/bin/get_instances
+
 alias ec2hostssa-east-1="rm -f /tmp/hosts_sa-east-1.tmp ; fn_hosts sa-east-1 ~/.aws_keys/ ; source /tmp/hosts_sa-east-1.tmp ; rm -f /tmp/hosts_sa-east-1.tmp"
 ```
 
-In the above example, will to this:
+The above example will:
 
-* First: make sure to remove the temporary file created by script
-* Second: call the function fn_hosts with two parameters: the region to search for instances and the ssh keys directory
-* Third: source the temporary file created to create the environment vars
-* Fourth: remove the temporary file created by script
+* Source the script
+* Make sure to remove the temporary file created by script
+* Call the function fn_hosts with two parameters: the region to search for instances and the ssh keys directory
+* Source the temporary file created to create the environment vars
+* Remove the temporary file created by script
 
 Now you can access your instances by doing this:
 
