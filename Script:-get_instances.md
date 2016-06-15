@@ -34,5 +34,7 @@ Now you can access your instances by doing this:
 eval $instancename_region_instanceid
 
 _**NOTE 1**_: if you named your instances with a minus sign ( - ) it will be converted to underscore ( _ ) to be possible to source the environment variable. 
+
 _**NOTE 2**_: The variable name will be lower case even if the instance name is upper case
+
 _**NOTE 2**_: The variable will be constructed with the following pattern: instancename_region_instanceid
